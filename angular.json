@@ -18,5 +18,12 @@
         "defaultConfiguration": "production" },
       "serve": { "builder": "@angular/build:dev-server",
         "configurations": { "production": { "buildTarget": "globaltech:build:production" }, "development": { "buildTarget": "globaltech:build:development" } },
-        "defaultConfiguration": "development" } } } }
+        "defaultConfiguration": "development"
+      }
+    }
+  }
+},
+"cli": {
+  "analytics": "d66f67b1-de2a-41af-a010-16a3aab87a07"
+}
 }

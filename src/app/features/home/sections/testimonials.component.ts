@@ -20,7 +20,7 @@ interface Testimonial { quote: string; author: string; role: string; }
         </div>
       </div>
       <div class="right">
-        <img src="images/steel.svg" alt="" loading="lazy" width="800" height="600">
+        <img src="images/home/steel.jpg" alt="Detalhe de precisão dos eixos e rolos conformadores em aço" loading="lazy" width="1200" height="900">
         <p class="tagline">Produção mais eficiente. Negócios mais grandes.</p>
       </div>
     </section>`,
@@ -32,8 +32,9 @@ interface Testimonial { quote: string; author: string; role: string; }
     .ctrl { display: flex; align-items: center; gap: 14px; button { background: none; border: 0; display: inline-flex; padding: 2px; } }
     .dots i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #c9ced3; margin-inline: 3px; &.on { background: var(--c-accent); } }
     .right { position: relative; color: #fff; display: flex; align-items: center; padding: 40px; overflow: hidden; }
-    .right img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .right .tagline { position: relative; max-width: 180px; }
+    .right img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+    .right::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,17,24,.78) 0%, rgba(11,17,24,.22) 60%, rgba(11,17,24,.08) 100%); }
+    .right .tagline { position: relative; z-index: 1; max-width: 190px; }
     @media (max-width: 900px) { .t { grid-template-columns: 1fr; } .left { clip-path: none; } .right { min-height: 220px; } }`,
 })
 export class TestimonialsComponent {

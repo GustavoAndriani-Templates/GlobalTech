@@ -8,7 +8,7 @@ import { IconComponent, IconName } from '@shared/ui/icon/icon.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <section class="cta">
-      <img src="images/cta.svg" alt="" loading="lazy" width="700" height="400">
+      <img src="images/home/cta.jpg" alt="Perfiladeira industrial com rolos conformadores de alta dureza" loading="lazy" width="1200" height="680">
       <div class="panel">
         <div class="copy">
           <h2 class="title">Vamos tirar seu projeto do papel?</h2>

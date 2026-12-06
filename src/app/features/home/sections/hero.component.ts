@@ -8,7 +8,7 @@ import { IconComponent } from '@shared/ui/icon/icon.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <section class="hero">
-      <img class="hero__bg" src="images/hero.svg" alt="" width="1200" height="800" fetchpriority="high">
+      <img class="hero__bg" src="images/home/hero.jpg" alt="Linha industrial de perfiladeira GlobalTech" width="1600" height="960" fetchpriority="high">
       <div class="container hero__inner">
         <p class="eyebrow">MÁQUINAS INDUSTRIAIS IMPORTADAS</p>
         <h1 class="title">Força<br>Tecnologia<br><span class="accent">Resultados</span></h1>

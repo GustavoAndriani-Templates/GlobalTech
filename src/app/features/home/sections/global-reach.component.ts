@@ -8,7 +8,7 @@ import { IconComponent, IconName } from '@shared/ui/icon/icon.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <section class="reach">
-      <img class="map" src="images/map.svg" alt="" loading="lazy" width="900" height="420">
+      <img class="map" src="images/home/map.jpg" alt="Mapa global com rotas de importação convergindo para o Brasil" loading="lazy" width="1280" height="720">
       <div class="container grid">
         <div class="text">
           <p class="eyebrow">ATUAÇÃO GLOBAL</p>
@@ -24,7 +24,7 @@ import { IconComponent, IconName } from '@shared/ui/icon/icon.component';
     </section>`,
   styles: `
     .reach { position: relative; background: var(--c-ink-2); color: #fff; padding: 56px 0; overflow: hidden; }
-    .map { position: absolute; right: 8%; top: 0; width: 55%; height: 100%; object-fit: contain; opacity: .5; }
+    .map { position: absolute; right: 6%; top: 50%; transform: translateY(-50%); width: 58%; height: 92%; object-fit: contain; mix-blend-mode: screen; opacity: .92; pointer-events: none; }
     .grid { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; }
     .text { max-width: 420px; display: grid; gap: 16px; } .text p:not(.eyebrow) { font-size: .88rem; }
     ul { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 8px; } li { display: flex; gap: 8px; align-items: center; font-size: .72rem; color: var(--c-accent); }

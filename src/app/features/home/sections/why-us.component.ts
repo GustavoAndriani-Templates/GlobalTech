@@ -9,7 +9,7 @@ import { IconComponent, IconName } from '@shared/ui/icon/icon.component';
   template: `
     <section class="why">
       <div class="main">
-        <img src="images/worker.svg" alt="" loading="lazy" width="900" height="700">
+        <img src="images/home/worker.jpg" alt="Engenheiro industrial GlobalTech acompanhando linha de produção" loading="lazy" width="1200" height="900">
         <div class="content">
           <p class="eyebrow">POR QUE ESCOLHER A GLOBALTECH</p>
           <h2 class="title">Mais que máquinas, parceria para o seu <span class="accent">crescimento</span></h2>
@@ -25,7 +25,7 @@ import { IconComponent, IconName } from '@shared/ui/icon/icon.component';
   styles: `
     .why { display: grid; grid-template-columns: 3fr 1fr; background: var(--c-ink); color: #fff; }
     .main { position: relative; min-height: 440px; display: flex; align-items: center; overflow: hidden; }
-    .main img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .main img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; }
     .main::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, var(--c-ink) 20%, rgba(11,17,24,.1) 70%); }
     .content { position: relative; z-index: 1; max-width: 520px; padding: 56px 0 56px max(24px, calc((100vw - var(--container)) / 2)); display: grid; gap: 18px; justify-items: start; }
     .content p:not(.eyebrow) { font-size: .9rem; }
